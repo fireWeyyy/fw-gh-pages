@@ -5,6 +5,13 @@
   text-align: center;
 }
 
+.blog-title {
+  color: transparent;
+  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
