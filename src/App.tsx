@@ -8,7 +8,7 @@ function App() {
     <>
       <h2>Hello, Welcome to 👉</h2>
 
-      <h1 className="blog-title">FW'S BLOG</h1>
+      <h1 className="blog-title">FW'S BLOG 2027</h1>
 
       <small>--- Updated on: 2026-10-28 ---</small>
 
